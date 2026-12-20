@@ -2,6 +2,9 @@
 
 Repositório dedicado ao projeto académico desenvolvido no âmbito da unidade curricular de **Projeto Temático em Eletrónica e Instrumentação** da **Licenciatura em Eletrónica e Mecânica Industrial** na **ESTGA / Universidade de Aveiro**, integrado no módulo temático de Instrumentação e Controlo, Eletrónica e Microcontroladores e Sistemas Digitais. Que obteve a classificação de 14 valores.
 
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/af203f89-ed23-431e-a391-d967b2041afc" />
+
+
 ## Autoria e Enquadramento
 - **Curso:** Licenciatura em Eletrónica e Mecânica Industrial
 - **Autores:** Eduardo Oliveira, Gonçalo Figueira, Juliana Jesus, Miguel Oliveira e Rodrigo Cabral

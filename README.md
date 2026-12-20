@@ -36,4 +36,4 @@ Este projeto permitiu consolidar e aplicar conhecimentos teóricos e práticos e
 - `Relatório final.pdf`: Relatório técnico completo do projeto, esquemas elétricos, modelação 3D, códigos e anexos.
 - `Codigo/`: Códigos-fonte em C para PIC18F2550 (`Maze Solver` e `Line Follower` / `MegaBot_V0.1`).
 - `Hardware_3D/`: Esquemas elétricos no Proteus, peças modeladas/impressas em 3D e documentação de componentes.
-- `Media/`: Fotografias dos módulos montados, ensaios na pista e registos de depuração.
+- `Media/`: Fotografias dos módulos montados, ensaios na pista e registos em video.

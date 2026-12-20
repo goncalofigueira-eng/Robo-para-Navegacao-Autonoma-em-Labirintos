@@ -4,7 +4,7 @@ Repositório dedicado ao projeto académico desenvolvido no âmbito da unidade c
 
 ## Autoria e Enquadramento
 - **Curso:** Licenciatura em Eletrónica e Mecânica Industrial
-- **Autores:** Eduardo Pereira Oliveira, Gonçalo Alexandre Silva Figueira, Juliana Rodrigues de Jesus, Miguel Afonso Gamelas Oliveira e Rodrigo Miguel Martins Cabral
+- **Autores:** Eduardo Oliveira, Gonçalo Figueira, Juliana Jesus, Miguel Oliveira e Rodrigo Cabral
 - **Orientador:** José Manuel Oliveira (com apoio na orientação/enquadramento de Daniel Albuquerque e Valter Silva)
 - **Ano Letivo:** 2024/2025
 - **Unidade Curricular:** Projeto Temático em Eletrónica e Instrumentação
